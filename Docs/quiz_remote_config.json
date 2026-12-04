@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "enonce": "Le cache-œil sert-il uniquement à cacher une blessure et à avoir l'air d'un gros dur ?",
+      "bonneReponse": 1,
+      "explication": "Astuce de loup de mer : un œil reste habitué au noir pour fouiller la cale !"
+    },
+    {
+      "enonce": "Nous, les pirates, on enterre notre or sur des îles désertes pour le garder en sécurité ?",
+      "bonneReponse": 1,
+      "explication": "L'or, ça se dépense ! Les trésors enterrés, c'est pour les histoires de taverne."
+    },
+    {
+      "enonce": "Barbe Noire utilise-t-il des mèches enflammées dans sa barbe pour terroriser ses ennemis ?",
+      "bonneReponse": 0,
+      "explication": "Ses mèches fumantes terrifiaient l'ennemi avant le premier coup de canon !"
+    },
+    {
+      "enonce": "À l'école, on t'apprend le matelotage, tu peux t'unir officiellement à ton meilleur pote pour partager l'or et hériter s'il se fait découper.",
+      "bonneReponse": 0,
+      "explication": "Le matelotage ! On partage le butin, et on hérite de l'autre. Belle amitié !"
+    },
+    {
+      "enonce": "Peut-on abandonner un capitaine s'il se révèle être un incapable ?",
+      "bonneReponse": 0,
+      "explication": "À la mer, l'équipage vote. Un capitaine incapable, on le débarque !"
+    },
+    {
+      "enonce": "Siffle-t-on pendant une tempête pour demander au vent de souffler plus fort ?",
+      "bonneReponse": 1,
+      "explication": "Par Neptune, surtout pas ! Siffler, c'est appeler des vents encore pires."
+    },
+    {
+      "enonce": "Peut-on cacher du rhum dans un tonneau d'eau pour le faire passer pour de l'eau ?",
+      "bonneReponse": 0,
+      "explication": "Vieille ruse de contrebandier ! Un pirate sans rhum, c'est un navire sans fond."
+    },
+    {
+      "enonce": "Les boucles d'oreilles des pirates servent-elles à payer leur enterrement s'ils meurent en mer ?",
+      "bonneReponse": 0,
+      "explication": "Eh oui ! Même mort, un pirate garde le sens des affaires."
+    },
+    {
+      "enonce": "Un pirate qui tombe à la mer doit-il absolument abandonner ses bottes pour nager plus vite ?",
+      "bonneReponse": 1,
+      "explication": "Et puis quoi encore, sac à vin ? Remonte surtout à bord avant les requins !"
+    },
+    {
+      "enonce": "Les pirates enterrent-ils parfois leurs ennemis avec une carte au trésor pour leur faire une dernière blague ?",
+      "bonneReponse": 1,
+      "explication": "Gâcher une carte au trésor pour une blague ? Jamais ! L'or, c'est sacré."
+    }
+  ]
+}

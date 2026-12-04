@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ProfEcole_Perroquet
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 0
+  - m_Path: ProfEcole
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Cuisse.L
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Cuisse.L/Jambe.L
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Cuisse.R
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Cuisse.R/Jambe.R
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse/Bras.L
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse/Bras.L/AvantBras.L
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse/Bras.L/AvantBras.L/Main.L
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse/Bras.R
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse/Bras.R/AvantBras.R
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse/Bras.R/AvantBras.R/Main.R
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse/Perroquet
+    m_Weight: 1
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse/Perroquet/PerroquetTete
+    m_Weight: 1
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Torse/Tete
+    m_Weight: 0
+  - m_Path: ProfEcole_Squelette/Racine/Bassin/Ventre
+    m_Weight: 0
